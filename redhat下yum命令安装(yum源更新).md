@@ -31,3 +31,5 @@
     
 ### 5.更新系统：
     yum update
+
+感谢博主：https://blog.csdn.net/Jimi_zy/article/details/125008814
