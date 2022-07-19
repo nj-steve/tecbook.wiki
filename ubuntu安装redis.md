@@ -10,7 +10,8 @@ sudo apt-get install -y redis-server
 service redis restart
 
 ### 登录执行操作
-redis-cli
+* redis-cli
+* redis-cli -h host -p port -a password
 
 ### redis操作的时候就会提示输入密码
 * 不输入密码就进行操作redis的话会提示：(error) NOAUTH Authentication required.
