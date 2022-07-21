@@ -1,4 +1,10 @@
 ### 打开ssh配置文件
-_sudo vim /etc/ssh/sshd_config_
-_找到：Port 22_
-_将后面的22修改为想要设置的端口号_
+* sudo vim /etc/ssh/sshd_config
+* 找到：Port 22
+* 将后面的22修改为想要设置的端口号
+
+### 重启ssh服务
+* sudo service ssh restart
+
+### SSH服务监听的端口
+* sudo netstat -tunlp | grep ssh
