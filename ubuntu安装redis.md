@@ -6,7 +6,7 @@ sudo apt-get install -y redis-server
 * 修改配置文件里的requirepass,把注释关掉,然后后面改为你想设置的密码
 * requirepass 123456789
 
-* # bind 127.0.0.1 ::1
+* #### bind 127.0.0.1 ::1
 * 改为：bind 10.0.7.92 ::1或bind 0.0.0.0 ::1
 
 ### 重新启动redis
