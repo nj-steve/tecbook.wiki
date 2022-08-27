@@ -14,6 +14,15 @@ NFS本身是没有提供信息传输的协议和功能的，但NFS却能让我�
 ### 编辑/etc/exports文件
 /data *(rw,sync,no_subtree_check,no_root_squash)
 
+/storage    *(rw,sync,no_root_squash)
+
+* Rw 该主机对该共享目录有读写权限
+* Sync 资料同步写入到内存与硬盘中
+* subtree_check 如果共享/usr/bin之类的子目录时，强制NFS检查父目录的权限（默认）
+* no_subtree_check 和上面相对，不检查父目录权限
+* Root_squash 客户机用root用户访问该共享文件夹时，将root用户映射成匿名用户
+* No_root_squash 客户机用root访问该共享文件夹时，不映射root用户
+
 ### 重启nfs服务
 **systemctl restart nfs-kernel-server.service**
 
