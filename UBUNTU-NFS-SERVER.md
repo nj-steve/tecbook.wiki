@@ -38,3 +38,26 @@ NFS本身是没有提供信息传输的协议和功能的，但NFS却能让我�
 ### 重启nfs服务
 sudo service nfs-kernel-server restart
 
+## 常用命令工具
+
+在安装NFS服务器时，已包含常用的命令行工具，无需额外安装。
+
+### 显示已经mount到本机nfs目录的客户端机器。
+
+sudo showmount -e localhost
+
+### 将配置文件中的目录全部重新export一次！无需重启服务。
+
+sudo exportfs -rv
+
+### 查看NFS的运行状态
+
+sudo nfsstat
+
+### 查看rpc执行信息，可以用于检测rpc运行情况
+
+sudo rpcinfo
+
+### 查看网络端口，NFS默认是使用111端口。
+
+sudo netstat -tu -4
