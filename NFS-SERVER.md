@@ -28,3 +28,13 @@ NFS本身是没有提供信息传输的协议和功能的，但NFS却能让我�
 
 ### 检查nfs服务状态
 **systemctl status nfs-kernel-server.service**
+
+### 创建共享目录
+
+* sudo mkdir -p /data
+
+* sudo mkdir -p /storage
+
+### 重启nfs服务
+sudo service nfs-kernel-server restart
+
