@@ -6,3 +6,9 @@ NFS本身是没有提供信息传输的协议和功能的，但NFS却能让我�
 或者说NFS也是一个RPC SERVER.所以只要用到NFS的地方都要启动RPC服务，不论是NFS SERVER或者NFS CLIENT。这样SERVER和CLIENT才能通过RPC来实现PROGRAM PORT的对应。
 可以这么理解RPC和NFS的关系：NFS是一个文件系统，而RPC是负责负责信息的传输。
 
+### 安装NFS服务
+执行以下命令安装NFS服务器，apt会自动安装nfs-common、rpcbind等13个软件包
+**sudo apt install nfs-kernel-server**
+
+编辑/etc/exports文件
+/data *(rw,sync,no_subtree_check,no_root_squash)
