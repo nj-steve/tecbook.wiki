@@ -11,5 +11,11 @@ NFS本身是没有提供信息传输的协议和功能的，但NFS却能让我�
 
 **sudo apt install nfs-kernel-server**
 
-编辑/etc/exports文件
+### 编辑/etc/exports文件
 /data *(rw,sync,no_subtree_check,no_root_squash)
+
+### 重启nfs服务
+**systemctl restart nfs-kernel-server.service**
+
+### 检查nfs服务状态
+**systemctl status nfs-kernel-server.service**
