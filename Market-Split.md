@@ -4,6 +4,8 @@
   EnableSealing = false
   EnableSectorStorage = false
   EnableMarkets = true
+***
+
 
 ### The mining/sealing/proving node
 [Subsystems]
@@ -11,3 +13,4 @@
   EnableSealing = true
   EnableSectorStorage = true
   EnableMarkets = false
+***
