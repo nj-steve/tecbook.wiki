@@ -32,4 +32,6 @@
 * cp ~/.lotusminer/dagstore /backup/ #If you have initialized the dagstore already built up   
 * cp ~/.lotusminer/config.toml /backup/  
 
+### step 5. 输出变量值，以供market节点使用
+
 
