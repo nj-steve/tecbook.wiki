@@ -1,4 +1,12 @@
 
+### 导入环境变量
+* export FULLNODE_API_INFO=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJBbGxvdyI6WyJyZWFkIiwid3JpdGUiLCJzaWduIiwiYWRtaW4iXX0:/ip4/10.0.7.91/tcp/1234/http
+
+* export MINER_API_INFO=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJBbGxvdyI6WyJyZWFkIiwid3JpdGUiLCJzaWduIiwiYWRtaW4iXX0:/ip4/10.0.7.71/tcp/2345/http
+
+* export MARKETS_API_INFO=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJBbGxvdyI6WyJyZWFkIiwid3JpdGUiLCJzaWduIiwiYWRtaW4iXX0:/ip4/10.0.7.71/tcp/8787/http
+
+
 ## ### The mining/sealing/proving 节点配置
 
 ### step 1. 停止mining/sealing/proving节点
