@@ -36,3 +36,5 @@ use ps ax | grep lotus to find the process id of a running lotus/lotus-miner/lot
 
 
 cat /etc/security/limits.conf
+
+ulimit -SHn 1048576
