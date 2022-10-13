@@ -26,3 +26,13 @@ Run the following command: sudo nano /etc/sysctl.conf
 Add the following line to the opened file: fs.file-max = 1048576
 Then run the following command to apply the above changes: sudo sysctl -p
 Reboot your system and check your new limits have been applied using the same steps above.
+
+
+fs.nr_open is worth considering too for /etc/sysctl.conf
+
+setting the values in /etc/sysctl.conf is the only way to make the file limit work correctly with systemd controlled processes!
+
+use ps ax | grep lotus to find the process id of a running lotus/lotus-miner/lotus-worker and then use cat /proc/PROCESS_ID/limits to evaluate that the limits set in the service file via LimitNOFILE=32000000:128000000 are working!
+
+
+cat /etc/security/limits.conf
