@@ -14,5 +14,5 @@
 ### 4.编辑配置文件
 * cd aria2
 * vi aria2.conf
-
+### 5.启动
 * aria2c --conf-path=/root/.config/aria2/aria2.conf -D
