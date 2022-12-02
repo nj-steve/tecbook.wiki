@@ -15,10 +15,10 @@ NFS本身是没有提供信息传输的协议和功能的，但NFS却能让我�
 /data *(rw,sync,no_subtree_check,no_root_squash)
 
 /storage    *(rw,sync,no_root_squash)
+
 /lun01    *(rw,sync,no_root_squash)
+
 /lun02    *(rw,sync,no_root_squash)
-/lun03    *(rw,sync,no_root_squash)
-/lun04    *(rw,sync,no_root_squash)
 
 
 * Rw 该主机对该共享目录有读写权限
