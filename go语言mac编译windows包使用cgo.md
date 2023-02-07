@@ -1,7 +1,7 @@
 1.报错：
-error : build constraints exclude all Go files in
-export CGO_ENABLED=“1”。
-CGO就是可以让go调用c的一种特性（表述不太专业，欢迎大佬指正），要使用CGO特性，需要安装C／C构建工具链，在macOS和Linux下是要安装和GCC，在windows下是需要安装MinGW工具。同时需要保证环境变量CGO_ENABLED被设置为1，这表示CGO是被启用的状态。在本地构建时CGO_ENABLED默认是启用的，当交叉构建时CGO默认是禁止的。比如要交叉构建ARM环境运行的Go程序，需要手工设置好C/C交叉构建的工具链，同时开启CGO_ENABLED环境变量。然后通过import "C"语句启用CGO特性。
+* error : build constraints exclude all Go files in
+* export CGO_ENABLED=“1”。
+* CGO就是可以让go调用c的一种特性（表述不太专业，欢迎大佬指正），要使用CGO特性，需要安装C／C构建工具链，在macOS和Linux下是要安装和GCC，在windows下是需要安装MinGW工具。同时需要保证环境变量CGO_ENABLED被设置为1，这表示CGO是被启用的状态。在本地构建时CGO_ENABLED默认是启用的，当交叉构建时CGO默认是禁止的。比如要交叉构建ARM环境运行的Go程序，需要手工设置好C/C交叉构建的工具链，同时开启CGO_ENABLED环境变量。然后通过import "C"语句启用CGO特性。
 
 2.报错
 gcc_libinit_windows.c:8:10: fatal error: 'windows.h' file not found
