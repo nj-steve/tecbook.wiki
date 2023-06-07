@@ -15,3 +15,6 @@
 
 * 6.multi sign datacap
 * https://datacapstats.io/notaries?showInactive=false
+
+* 7.PPT Governance Calls
+* https://drive.google.com/drive/u/0/folders/1zTy6YZWlG0KH6eQCEoKA8nDRP2JZnnp1
