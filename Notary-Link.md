@@ -9,3 +9,6 @@
 
 * 4.sign for client
 * https://filplus.fil.org/
+
+* 5.Youtube Governance Calls
+* https://www.youtube.com/playlist?list=PL_0VrY55uV1-cwaAU8lcChONxYQ_Bj9hx
