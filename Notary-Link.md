@@ -12,3 +12,6 @@
 
 * 5.Youtube Governance Calls
 * https://www.youtube.com/playlist?list=PL_0VrY55uV1-cwaAU8lcChONxYQ_Bj9hx
+
+* 6.multi sign datacap
+* https://datacapstats.io/notaries?showInactive=false
