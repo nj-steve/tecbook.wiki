@@ -28,3 +28,6 @@
 
 * 10.roadmap
 * https://filplus.storage/#roadmap
+
+* 11.ledger setup
+* https://docs.google.com/presentation/d/1FtBxdN7fhlrbA7YqfXC1V5dsJFqCjsRCcz-ZbA9pve0/edit#slide=id.g103f5d08ce3_0_1191
