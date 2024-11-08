@@ -1,0 +1,29 @@
+NAME:
+   boost - Boost client for Filecoin
+
+USAGE:
+   boost [global options] command [command options] [arguments...]
+
+VERSION:
+   2.3.0+mainnet+git.15f5241.dirty
+
+COMMANDS:
+   init              Initialise Boost client repo
+   deal              Make an online deal with Boost
+   deal-status       
+   retrieve          Retrieve a file by payload CID from a miner
+   offline-deal      Make an offline deal with Boost
+   provider          Info about Storage Providers
+   wallet            Manage wallets with Boost
+   allocate          Create new allocation[s] for verified deals
+   list-allocations  Lists all allocations for a client address(wallet)
+   list-claims       List claims made by provider
+   extend-claim      extend claim expiration (TermMax)
+   help, h           Shows a list of commands or help for one command
+
+GLOBAL OPTIONS:
+   --repo value   repo directory for Boost client (default: "~/.boost-client") [$BOOST_CLIENT_REPO]
+   --vv           enables very verbose mode, useful for debugging the CLI (default: false)
+   --json         output results in json format (default: false)
+   --help, -h     show help
+   --version, -v  print the version
