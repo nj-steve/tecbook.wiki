@@ -1,29 +1,10 @@
-NAME:
-   boost - Boost client for Filecoin
 
-USAGE:
-   boost [global options] command [command options] [arguments...]
+<img width="624" alt="image" src="https://github.com/user-attachments/assets/3b171a87-30a7-48e4-a6dc-a64ec98bb0e1">
 
-VERSION:
-   2.3.0+mainnet+git.15f5241.dirty
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/275d3438-a42d-4ef5-8485-2a9bd315347c">
 
-COMMANDS:
-   init              Initialise Boost client repo
-   deal              Make an online deal with Boost
-   deal-status       
-   retrieve          Retrieve a file by payload CID from a miner
-   offline-deal      Make an offline deal with Boost
-   provider          Info about Storage Providers
-   wallet            Manage wallets with Boost
-   allocate          Create new allocation[s] for verified deals
-   list-allocations  Lists all allocations for a client address(wallet)
-   list-claims       List claims made by provider
-   extend-claim      extend claim expiration (TermMax)
-   help, h           Shows a list of commands or help for one command
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/53e6f9df-cfcc-474a-9154-c23f362d853b">
 
-GLOBAL OPTIONS:
-   --repo value   repo directory for Boost client (default: "~/.boost-client") [$BOOST_CLIENT_REPO]
-   --vv           enables very verbose mode, useful for debugging the CLI (default: false)
-   --json         output results in json format (default: false)
-   --help, -h     show help
-   --version, -v  print the version
+<img width="671" alt="image" src="https://github.com/user-attachments/assets/93e0d160-2478-49d4-ac12-227d33e95279">
+
+<img width="637" alt="image" src="https://github.com/user-attachments/assets/e45182f0-e1b0-4c97-8840-401ae2401523">
